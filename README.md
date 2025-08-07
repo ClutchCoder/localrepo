@@ -1,2 +1,3 @@
 # voidrepo
-open for just checking
+First repository
+Author : Hitesh kalbande
